@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidade — Nota Fácil PJ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: "Inter", system-ui, sans-serif; line-height: 1.7; color: #0f172a; background: #f8fafc; }
+      nav { background: #155eef; color: white; padding: 1rem 1.5rem; }
+      nav a { color: white; text-decoration: none; margin-right: 1.5rem; font-weight: 600; }
+      main { max-width: 800px; margin: 0 auto; padding: 3rem 1.5rem; }
+      h1 { font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem; }
+      .meta { color: #64748b; margin-bottom: 2rem; font-size: 0.9rem; }
+      h2 { font-size: 1.4rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem; color: #1e293b; }
+      h3 { font-size: 1.1rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+      p { margin-bottom: 0.75rem; color: #475569; }
+      ul, ol { padding-left: 1.5rem; margin-bottom: 0.75rem; }
+      li { color: #475569; margin-bottom: 0.3rem; }
+      strong { color: #0f172a; }
+      .callout { background: #e0f2fe; border-left: 4px solid #0e7490; padding: 1rem 1.5rem; border-radius: 0 0.5rem 0.5rem 0; margin: 1rem 0; color: #0c4a6e; }
+      .callout strong { color: #0c4a6e; }
+      code { background: #f1f5f9; padding: 0.1rem 0.4rem; border-radius: 0.25rem; font-size: 0.9em; }
+      footer { text-align: center; padding: 2rem 1.5rem; color: #64748b; font-size: 0.85rem; border-top: 1px solid #e2e8f0; }
+      a.inline { color: #155eef; }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Nota Fácil PJ</a>
+      <a href="suporte.html">Suporte</a>
+      <a href="privacy.html">Privacidade</a>
+      <a href="terms.html">Termos</a>
+      <a href="non-affiliation.html">Não Afiliação</a>
+    </nav>
+
+    <main>
+      <h1>Política de Privacidade</h1>
+      <p class="meta">Última atualização: 29 de maio de 2026 · Versão 1.0</p>
+
+      <div class="callout">
+        <strong>Resumo rápido:</strong> Por padrão, seus dados ficam no seu
+        navegador. Três recursos são <strong>opcionais e desligados até você
+        ativar</strong>: sincronização em nuvem, assistente de IA (com a sua
+        própria chave) e pagamento via Pix. Não pedimos a sua senha do portal da
+        prefeitura. Você pode exportar ou apagar tudo quando quiser.
+      </div>
+
+      <h2>1. Quem somos</h2>
+      <p>
+        O Nota Fácil PJ é uma extensão Chrome privada e independente que ajuda
+        MEI, autônomos, profissionais liberais e pequenas empresas de serviço a
+        organizar clientes, serviços e cobranças e a conferir os dados de uma
+        NFS-e antes de emiti-la no portal da prefeitura.
+      </p>
+      <p>
+        <strong>Não somos prefeitura, Receita Federal nem órgão público</strong>
+        e não emitimos a nota por você em nenhum portal oficial. Veja o
+        <a class="inline" href="non-affiliation.html">Aviso de Não Afiliação</a>.
+      </p>
+
+      <h2>2. Que dados tratamos</h2>
+
+      <h3>2.1. Dados que você cadastra</h3>
+      <ul>
+        <li>Clientes/tomadores: nome, CPF/CNPJ, e-mail, endereço e histórico</li>
+        <li>Serviços: código (LC 116/lista municipal), valor e descrição</li>
+        <li>Notas, recibos, recorrências e contratos que você registra</li>
+        <li>Seu e-mail, usado para ativar e validar a licença</li>
+      </ul>
+
+      <h3>2.2. Dados lidos no portal da prefeitura</h3>
+      <p>
+        Quando <strong>você</strong> abre o portal de NFS-e e aciona o painel
+        assistente, lemos apenas os campos visíveis da página (DOM) para ajudar
+        a conferir e preencher. Essa leitura é <strong>transitória</strong>: não
+        armazenamos nem transmitimos o conteúdo do portal.
+      </p>
+
+      <h3>2.3. O que NÃO coletamos</h3>
+      <ul>
+        <li><strong>Sua senha do portal da prefeitura ou gov.br</strong></li>
+        <li>Cookies de sessão</li>
+        <li>Histórico de navegação fora do portal que você abriu</li>
+        <li>Localização geográfica</li>
+        <li>Dados de outras abas ou outros sites</li>
+      </ul>
+
+      <h2>3. Onde os dados ficam</h2>
+      <p>
+        Por padrão, tudo fica no seu navegador, em
+        <code>chrome.storage.local</code>. <strong>Nenhum dado é enviado para
+        servidores externos sem você ativar um dos recursos opcionais abaixo.</strong>
+      </p>
+
+      <h2>4. Recursos opcionais que enviam dados (opt-in)</h2>
+
+      <h3>4.1. Sincronização em nuvem (opcional)</h3>
+      <p>
+        Se você ativar a sincronização, os dados que você cadastra são
+        replicados em nuvem (Supabase) para uso entre dispositivos, trafegando
+        por conexão criptografada (HTTPS). Vem <strong>desligada por padrão</strong>.
+      </p>
+
+      <h3>4.2. Assistente de IA — BYOK (opcional)</h3>
+      <p>
+        Se você fornecer a sua própria chave de API (BYOK), o texto que você
+        envia para gerar descrições de serviço é enviado diretamente do seu
+        navegador ao provedor de IA (Anthropic) usando a <strong>sua</strong>
+        chave. Não embutimos chave nossa, não intermediamos a chamada e
+        <strong>não armazenamos a sua chave em nossos servidores</strong> (ela
+        fica no seu navegador). Vem <strong>desligado por padrão</strong>.
+      </p>
+
+      <h3>4.3. Pagamento via Pix</h3>
+      <p>
+        Ao ativar um plano, enviamos ao nosso backend apenas o
+        <strong>e-mail</strong>, um <strong>identificador de dispositivo</strong>
+        e o <strong>plano</strong> escolhido, para gerar a cobrança Pix e validar
+        a licença. <strong>Não enviamos os seus dados fiscais</strong> (clientes,
+        notas, valores) para o processamento do pagamento.
+      </p>
+
+      <h2>5. Com quem os dados podem ser compartilhados (subprocessadores)</h2>
+      <p>
+        Não vendemos, não alugamos e não compartilhamos seus dados para
+        publicidade. Usamos provedores apenas para operar os recursos que você
+        ativa:
+      </p>
+      <ul>
+        <li><strong>Mercado Pago</strong> — processamento do pagamento Pix.</li>
+        <li><strong>Supabase</strong> — armazenamento da sincronização em nuvem (se ativada).</li>
+        <li><strong>Anthropic</strong> — geração de descrições pela IA (se ativada, com a sua chave).</li>
+      </ul>
+
+      <h2>6. Finalidade do tratamento</h2>
+      <ul>
+        <li>Mostrar seu painel, clientes, serviços e histórico de notas</li>
+        <li>Conferir e validar os dados antes da emissão no portal</li>
+        <li>Calcular lembretes de recorrências e cobranças</li>
+        <li>Gerar relatórios para você e seu contador</li>
+        <li>Validar sua licença ativa</li>
+      </ul>
+
+      <h2>7. Base legal (LGPD)</h2>
+      <ul>
+        <li><strong>Execução de contrato</strong> (Art. 7º, V): para entregar o serviço contratado</li>
+        <li><strong>Consentimento</strong> (Art. 7º, I): para recursos opcionais (sync em nuvem e IA)</li>
+        <li><strong>Legítimo interesse</strong> (Art. 7º, IX): para validações e lembretes locais</li>
+      </ul>
+
+      <h2>8. Seus direitos</h2>
+      <ul>
+        <li><strong>Acesso</strong>: ver todos os dados armazenados</li>
+        <li><strong>Correção</strong>: editar dados incorretos</li>
+        <li><strong>Exclusão</strong>: apagar tudo pela própria extensão</li>
+        <li><strong>Portabilidade</strong>: exportar em CSV/JSON</li>
+        <li><strong>Revogação de consentimento</strong>: desligar sync/IA a qualquer momento</li>
+      </ul>
+
+      <h2>9. Retenção</h2>
+      <p>
+        Mantemos os dados enquanto a extensão estiver instalada. Ao desinstalar,
+        o Chrome remove o armazenamento local. Se você usou a sincronização,
+        pode solicitar a exclusão dos dados em nuvem por e-mail.
+      </p>
+
+      <h2>10. Crianças</h2>
+      <p>
+        O Nota Fácil PJ não é direcionado a menores de 18 anos e não coleta
+        conscientemente dados de menores.
+      </p>
+
+      <h2>11. Alterações</h2>
+      <p>
+        Esta política pode ser atualizada. Mudanças significativas serão
+        comunicadas dentro da extensão e nesta página, com a data de revisão.
+      </p>
+
+      <h2>12. Contato</h2>
+      <p>
+        Para questões de privacidade ou para exercer seus direitos LGPD:<br />
+        E-mail: <a class="inline" href="mailto:suporte@upaiva.dev">suporte@upaiva.dev</a>
+      </p>
+      <p>
+        Você também pode contatar a Autoridade Nacional de Proteção de Dados
+        (ANPD) em <a class="inline" href="https://www.gov.br/anpd/pt-br">gov.br/anpd</a>.
+      </p>
+    </main>
+
+    <footer>
+      © 2026 Nota Fácil PJ · <a href="index.html" style="color:#155eef;">Voltar ao início</a>
+    </footer>
+  </body>
+</html>
